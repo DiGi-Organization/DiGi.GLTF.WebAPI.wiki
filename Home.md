@@ -1,5 +1,3 @@
-# DiGi.GLTF.WebAPI Wiki
-
 The DiGi.GLTF.WebAPI repository of the DiGi software suite.
 
 * **Target Framework:** `net10.0`
